@@ -53,7 +53,7 @@ echo $keygen->alphanum()->generate('strtoupper'); // e.g TM-3X5T80V
 >_**`mutates`**_  
   The `mutates` property is an array of `AbstractGenerator` instances that are linked to this generator to inherit the property changes from it.
 
-### `AbstractGenerator` Methods
+### `AbstractGenerator` Methods  
 _**`length` ( `int`  _`$length`_ , `bool`  _`$propagateMutation`_ = `true` )**_
 ___
   The `length()` method sets the key length property of the generator. If the `$length` parameter is missing or not a number, then the length property remains unchanged. The `$propagateMutation` parameter is a `boolean` that indicates if change in the `length` property should be inherited by generators in the `mutates` collection of this generator. It defaults to `true`.
