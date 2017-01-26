@@ -190,3 +190,7 @@ ___
 **`token` ( int _`$length`_ )**  
 ___
   The `token()` method returns an instance of the built-in `TokenGenerator` which generates base64-encoded tokens.
+
+[callable]: <http://php.net/manual/en/language.types.callable.php> "PHP Callbacks / Callables"
+[chaining]: <https://en.wikipedia.org/wiki/Method_chaining> "Method Chaining"
+[facade]: <https://en.wikipedia.org/wiki/Facade_pattern> "Facade pattern"
