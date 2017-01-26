@@ -54,31 +54,31 @@ echo $keygen->alphanum()->generate('strtoupper'); // e.g TM-3X5T80V
   The `mutates` property is an array of `AbstractGenerator` instances that are linked to this generator to inherit the property changes from it.
 
 ### `AbstractGenerator` Methods  
-_**`length` ( `int`  _`$length`_ , `bool`  _`$propagateMutation`_ = `true` )**_
+**`length` ( `int`  _`$length`_ , `bool`  _`$propagateMutation`_ = `true` )**
 ___
   The `length()` method sets the key length property of the generator. If the `$length` parameter is missing or not a number, then the length property remains unchanged. The `$propagateMutation` parameter is a `boolean` that indicates if change in the `length` property should be inherited by generators in the `mutates` collection of this generator. It defaults to `true`.
 
-_**`prefix` ( `string`  _`$prefix`_ , `bool`  _`$propagateMutation`_ = `true` )**_  
+**`prefix` ( `string`  _`$prefix`_ , `bool`  _`$propagateMutation`_ = `true` )**  
 ___
   The `prefix()` method sets the prefix of the generator. If the `$prefix` string is empty, it clears any existing prefix on the generator. The `$propagateMutation` parameter is a `boolean` that indicates if change in the `prefix` property should be inherited by generators in the `mutates` collection of this generator. It defaults to `true`.
 
-_**`suffix` ( `string`  _`$suffix`_ , `bool`  _`$propagateMutation`_ = `true` )**_  
+**`suffix` ( `string`  _`$suffix`_ , `bool`  _`$propagateMutation`_ = `true` )**  
 ___
   The `suffix()` method sets the suffix of the generator. If the `$suffix` string is empty, it clears any existing suffix on the generator. The `$propagateMutation` parameter is a `boolean` that indicates if change in the `suffix` property should be inherited by generators in the `mutates` collection of this generator. It defaults to `true`.
 
-_**`mutable` ( `string`  _`$prop`_ `[...]` )**_  
+**`mutable` ( `string`  _`$prop`_ `[...]` )**  
 ___
   The `mutable()` method whitelists one or more mutable properties of the generator. It takes one or more `AbstractGenerator` properties as arguments. Properties passed to the `mutable()` method will change due to changes in the same properties of the `AbstractGenerator` instance this generator is linked to.
 
-_**`immutable` ( `string`  _`$prop`_ `[...]` )**_  
+**`immutable` ( `string`  _`$prop`_ `[...]` )**  
 ___
   The `immutable()` method blacklists one or more mutable properties of the generator. It takes one or more `AbstractGenerator` properties as arguments. Properties passed to the `immutable()` method will never inherit changes.
 
-_**`mutate` ( `AbstractGenerator`  _`$generator`_ `[...]` )**_  
+**`mutate` ( `AbstractGenerator`  _`$generator`_ `[...]` )**  
 ___
   The `mutate()` method whitelists one or more `AbstractGenerator` instances, passed as arguments to it, to be linked to the generator. `AbstractGenerator` instances passed to the `mutate()` method will watch for and inherit property changes from this generator.
 
-_**`dontMutate` ( `AbstractGenerator`  _`$generator`_ `[...]` )**_  
+**`dontMutate` ( `AbstractGenerator`  _`$generator`_ `[...]` )**  
 ___
   The `dontMutate()` method blacklists one or more `AbstractGenerator` instances, passed as arguments to it, from watching for and inheriting property changes from this generator.
 
@@ -175,18 +175,18 @@ $instance2 = Keygen::length(10);
 
 > The following are **own methods** of the `Keygen` class. Each takes a `$length` parameter as the only argument and returns a built-in `Generator` instance. The `$length` parameter is an `integer` that specifies the `length` property for the returned generator. If the `$length` parameter is missing or is not an integer, the length is inherited from the `length` property of the `Keygen` generator.
 
-_**`numeric` ( int _`$length`_ )**_
+**`numeric` ( int _`$length`_ )**
 ___
   The `numeric()` method returns an instance of the built-in `NumericGenerator` which generates keys containing only digit characters.
 
-_**`alphanum` ( int _`$length`_ )**_  
+**`alphanum` ( int _`$length`_ )**  
 ___
   The `alphanum()` method returns an instance of the built-in `AlphaNumericGenerator` which generates keys containing both alphabetic and digit characters.
 
-_**`bytes` ( int _`$length`_ )**_  
+**`bytes` ( int _`$length`_ )**  
 ___
   The `bytes()` method returns an instance of the built-in `RandomByteGenerator` which generates sequences of random bytes in _binary_ form. The `hex()` method of the `RandomByteGenerator` can be called before the `generate()` method to return the bytes in _hexadecimal_ form and of the same key length.
 
-_**`token` ( int _`$length`_ )**_  
+**`token` ( int _`$length`_ )**  
 ___
   The `token()` method returns an instance of the built-in `TokenGenerator` which generates base64-encoded tokens.
