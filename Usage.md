@@ -78,3 +78,5 @@ echo Keygen::bytes()->suffix('.img')->generate(true, ['strrev', function($key) {
 	return substr(md5($key), mt_rand(0,8), 20);
 }], 'strtoupper');
 ```
+
+[callable]: <http://php.net/manual/en/language.types.callable.php> "PHP Callbacks / Callables"
