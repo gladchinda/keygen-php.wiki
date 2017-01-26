@@ -1,5 +1,3 @@
-# Keygen: Usage
-
 ## Basic Key Generation
 > The Keygen package ships with four built-in key generators for four key types namely: `numeric`, `alphanumeric`, `token` and `byte` - and exposes methods to access these key generators. Each method can take an optional `$length` parameter which specifies the required key length. If the `$length` parameter is omitted, it defaults to `16`. The `generate()` method must be called to return the generated key.
 
